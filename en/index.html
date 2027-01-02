@@ -99,7 +99,7 @@
 
     <h2>5. Permissions</h2>
     <ul>
-        <li><strong>Internet (INTERNET) and network state (ACCESS_NETWORK_STATE)</strong>: to buy and restore the Pro plan, and to back up to and restore from Google Drive. The network state is checked to limit sending over mobile data.</li>
+        <li><strong>Internet (INTERNET) and network state (ACCESS_NETWORK_STATE)</strong>: to buy and restore the Pro plan, to check Google Play for a new version of the App, and to back up to and restore from Google Drive. The network state is checked to limit sending over mobile data.</li>
         <li><strong>In-app billing (com.android.vending.BILLING)</strong>: to buy and restore the Pro plan through Google Play.</li>
         <li><strong>Notifications (POST_NOTIFICATIONS)</strong>: for the writing reminder, if you turn it on. The reminder does not show what you wrote.</li>
         <li><strong>Start at boot (RECEIVE_BOOT_COMPLETED)</strong>: to schedule the reminder and automatic backup again after the phone restarts.</li>
@@ -111,6 +111,8 @@
     <h2>6. Third-party services</h2>
     <h3>Google Play (payment and distribution)</h3>
     <p>The App uses Google Play Billing for the purchase of the Pro plan. Payment information is managed by Google, and we never receive your card number or similar details. In the Google Play management console, we may see order information such as the order number, date and time, amount and country. Depending on your device settings, Google may collect information about app crashes and problems, and we may see it to the extent that Google provides it in a form that does not identify individuals.</p>
+    <h3>Google Play In-App Updates (update notice)</h3>
+    <p>When the App starts, it uses Google Play's in-app update library to check whether a new version is available on Google Play, and if so, shows a notice. This check is handled between your device and Google Play. We do not receive any information from it.</p>
     <h3>Google Drive and Google Play services (backup)</h3>
     <p>These are used for the backup in Section 4. <a href="https://policies.google.com/privacy?hl=en">Google's Privacy Policy</a> applies to how Google handles information.</p>
 
@@ -130,6 +132,7 @@
 
     <div class="footer">
         Established: December 30, 2026<br>
+        Revised: January 2, 2027 (added the update notice)<br>
         © 2026 BunDev
     </div>
 </div>
